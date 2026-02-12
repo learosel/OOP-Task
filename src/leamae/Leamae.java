@@ -1,4 +1,3 @@
-
 package leamae;
 
 public class Leamae {
@@ -36,5 +35,3 @@ public class Leamae {
         student2.displayInfo();
     }
 }
-
-
